@@ -14,7 +14,6 @@ export class AuthService {
   JWT_SECRET_KEY: string | Buffer = (ENV.JWT_SECRET_KEY = 'JWT_SECRET_KEY');
 
   constructor(
-    // @Inject(forwardRef(() => UsersService))
     private readonly userService: UsersService,
     private readonly jwtService: JwtService,
   ) {}
